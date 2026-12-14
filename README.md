@@ -1,5 +1,7 @@
 # SMART-VISION AMR | RESILIENT-AMR A*
 
+**선행 연구 기록**　장애물 정보를 저장하고 다시 사용할 때 경로 계획이 어떻게 달라지는지 실험한 개발 단계의 저장소입니다. 최종 구현과 역할은 [개인 주행 모듈](https://github.com/waterhyunsu/SMART-VISION-AMR)에 정리했습니다. [180쌍 비교 실험과 해석](https://velog.io/@waterhyunsu/ROS-2-SMART-VISION-AMR-%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2-12%EC%8B%9C%EA%B0%84-%EB%84%98%EA%B2%8C-%EB%B0%98%EB%B3%B5-%EC%8B%A4%ED%97%98%ED%95%98%EA%B3%A0-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%AA%A8%EC%95%84%EB%B3%B8-%EA%B8%B0%EB%A1%9D)
+
 > ROS 2 Humble 기반 TurtleBot3 물류 AMR 팀 프로젝트 — A* 주행, LiDAR 환경 변화 검증 및 변경 지도 재사용
 
 **프로젝트 기간:** 2026.10.19 ~ 2026.11.06 (3주)  
